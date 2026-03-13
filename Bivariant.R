@@ -5,12 +5,12 @@ dades <- read.csv("student-mat.csv", sep = ";")
 #Comprobamos que se hayan cargado correctamente (395 obs, 33 variables)
 nrow(dades)
 
-#Estudio 1: G1 (nota primer trimestre) vs. G3 (nota final)
+#Estudio 1: G1 (nota primer período) vs. G3 (nota final)
 
 #Mostramos el diagrama de dispersión
 #pch para escoger plotting character
 plot(dades$G1, dades$G3, 
-     main = "Relación entre Nota 1r Trimestre y Nota Final",
+     main = "Relación entre Nota 1r Período y Nota Final",
      xlab = "Nota G1", ylab = "Nota G3 (Final)", 
      pch = 19, col = "pink")
 
